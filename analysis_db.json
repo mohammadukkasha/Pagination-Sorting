@@ -1,0 +1,200 @@
+{
+  "8f68e2af-ec38-40e4-9ca5-0bc70c090061": [
+    {
+      "analysis_id": "73d0cea4-128c-4f42-b255-49faf7c0bf95",
+      "user_id": "8f68e2af-ec38-40e4-9ca5-0bc70c090061",
+      "text": "pyar kia to darna kai",
+      "word_count": 5,
+      "uppercase_letters": 0,
+      "uppercase_words": 0,
+      "special_characters": 0,
+      "special_chars_used": [],
+      "analyzed_at": "2026-03-01T18:09:20.657781+00:00"
+    }
+  ],
+  "05126f81-5ec3-44bb-9959-ec5c7fd012b5": [
+    {
+      "analysis_id": "3b5eb460-1a06-4a69-8833-e49bcd2c3504",
+      "user_id": "05126f81-5ec3-44bb-9959-ec5c7fd012b5",
+      "text": "pyar kia to darna kai",
+      "word_count": 5,
+      "uppercase_letters": 0,
+      "uppercase_words": 0,
+      "special_characters": 0,
+      "special_chars_used": [],
+      "analyzed_at": "2026-03-01T18:10:22.985461+00:00"
+    }
+  ],
+  "d841b91a-eed4-4235-bf0d-d72e7a33b633": [
+    {
+      "analysis_id": "8cdb6689-db25-44b1-b561-a6044f22d74c",
+      "user_id": "d841b91a-eed4-4235-bf0d-d72e7a33b633",
+      "text": "rehan is a good boy33 @#$%^&*()_  .he love smit###$$$$",
+      "word_count": 9,
+      "uppercase_letters": 0,
+      "uppercase_words": 0,
+      "special_characters": 18,
+      "special_chars_used": [
+        "#",
+        "$",
+        "%",
+        "&",
+        "(",
+        ")",
+        "*",
+        ".",
+        "@",
+        "^",
+        "_"
+      ],
+      "analyzed_at": "2026-03-02T07:12:56.384086+00:00"
+    }
+  ],
+  "71510098-72a8-49e8-bc06-2c1b93b221c4": [
+    {
+      "analysis_id": "fd94653b-dba7-4aba-99ab-609cbd587ef6",
+      "user_id": "71510098-72a8-49e8-bc06-2c1b93b221c4",
+      "text": " A BAD student",
+      "word_count": 3,
+      "uppercase_letters": 4,
+      "uppercase_words": 2,
+      "special_characters": 0,
+      "special_chars_used": [],
+      "analyzed_at": "2026-03-02T07:20:57.508280+00:00"
+    },
+    {
+      "analysis_id": "c4970242-ae38-46e7-803f-57e418e1407c",
+      "user_id": "71510098-72a8-49e8-bc06-2c1b93b221c4",
+      "text": " A BAD student @ABDUL rehan ",
+      "word_count": 5,
+      "uppercase_letters": 9,
+      "uppercase_words": 2,
+      "special_characters": 1,
+      "special_chars_used": [
+        "@"
+      ],
+      "analyzed_at": "2026-03-02T07:21:18.355073+00:00"
+    }
+  ],
+  "617cb597-8a15-4382-bd8f-55dfe7fe8718": [
+    {
+      "analysis_id": "5ec30a07-8486-465f-a520-cec9e5f47518",
+      "user_id": "617cb597-8a15-4382-bd8f-55dfe7fe8718",
+      "text": "Assakamualikum My Ukasha sahab hOpe your are doing well my paswiorrd is @ukashais Chikana",
+      "word_count": 14,
+      "uppercase_letters": 5,
+      "uppercase_words": 0,
+      "special_characters": 1,
+      "special_chars_used": [
+        "@"
+      ],
+      "analyzed_at": "2026-03-02T08:02:39.499966+00:00"
+    }
+  ],
+  "33ae4815-0946-40ef-9be1-0359c883cd8f": [],
+  "USR-0001": [
+    {
+      "analysis_id": "ANL-0005",
+      "user_id": "USR-0001",
+      "text": "assalam o alikum  mai EK ACHA BACHA  HUN @@##$$",
+      "word_count": 9,
+      "uppercase_letters": 14,
+      "uppercase_words": 4,
+      "special_characters": 6,
+      "special_chars_used": [
+        "#",
+        "$",
+        "@"
+      ],
+      "analyzed_at": "2026-03-03T05:36:15.961598+00:00"
+    },
+    {
+      "analysis_id": "ANL-0006",
+      "user_id": "USR-0001",
+      "text": "assalam o alikum  mai EK ACHA BACHA  HUN @@##$$",
+      "word_count": 9,
+      "uppercase_letters": 14,
+      "uppercase_words": 4,
+      "special_characters": 6,
+      "special_chars_used": [
+        "#",
+        "$",
+        "@"
+      ],
+      "analyzed_at": "2026-03-03T05:36:59.656319+00:00"
+    },
+    {
+      "analysis_id": "ANL-0007",
+      "user_id": "USR-0001",
+      "text": "assalam alikum  mai EK  @@##$$",
+      "word_count": 5,
+      "uppercase_letters": 2,
+      "uppercase_words": 1,
+      "special_characters": 6,
+      "special_chars_used": [
+        "#",
+        "$",
+        "@"
+      ],
+      "analyzed_at": "2026-03-03T05:42:48.267107+00:00"
+    }
+  ],
+  "USR-0002": [
+    {
+      "analysis_id": "ANL-0001",
+      "user_id": "USR-0002",
+      "text": " in ki wed and app achi hai lakin in ko mehnat karna ki zarorat hai",
+      "word_count": 15,
+      "uppercase_letters": 0,
+      "uppercase_words": 0,
+      "special_characters": 0,
+      "special_chars_used": [],
+      "analyzed_at": "2026-03-02T08:31:26.575317+00:00"
+    },
+    {
+      "analysis_id": "ANL-0002",
+      "user_id": "USR-0002",
+      "text": " in ki wed and app achi hai lakin in ko mehnat karna ki zarorat hai @FAIZAN BHAI WEB @wala ????//",
+      "word_count": 20,
+      "uppercase_letters": 13,
+      "uppercase_words": 2,
+      "special_characters": 8,
+      "special_chars_used": [
+        "/",
+        "?",
+        "@"
+      ],
+      "analyzed_at": "2026-03-02T08:32:01.430464+00:00"
+    }
+  ],
+  "USR-0003": [],
+  "USR-0004": [
+    {
+      "analysis_id": "ANL-0003",
+      "user_id": "USR-0004",
+      "text": "string",
+      "word_count": 1,
+      "uppercase_letters": 0,
+      "uppercase_words": 0,
+      "special_characters": 0,
+      "special_chars_used": [],
+      "analyzed_at": "2026-03-02T21:09:56.659074+00:00"
+    }
+  ],
+  "USR-0005": [
+    {
+      "analysis_id": "ANL-0004",
+      "user_id": "USR-0005",
+      "text": "AN ///it @professional ",
+      "word_count": 3,
+      "uppercase_letters": 2,
+      "uppercase_words": 1,
+      "special_characters": 4,
+      "special_chars_used": [
+        "/",
+        "@"
+      ],
+      "analyzed_at": "2026-03-03T04:22:01.748449+00:00"
+    }
+  ]
+}
